@@ -26,10 +26,20 @@ So, we found that `facebook.com` is the domain that attacker is trying to copy. 
 Here is the logic, 
 
 `“comparing images” #Some function here`
+
+
 `If Norm ==0`
+
+
     `“perform DOM check here” #Some function here`
+
+
 `else`
+
+
     `return “Both images are different. We are skipping the test”`
+
+
 
 We have challenges here too. Attacker can bypass the image check by doing a very slight change in the design. Also, even original Web page may contain animation which change everytime you load the page. We have to find a threshold value, so that we can detect and continue the test if there is very few changes in website design.
 
@@ -40,15 +50,35 @@ A very little change in the web page can give us very different hash values. The
 Here is the logic,
 
 `“comparing images” #Some function here`
+
+
 `If Norm==0`
+
+
     `“perform Dom hash value check here” #Some function here`
+
+
      `if “phishing webpage DOM hash value”==”original web page DOM hash value”`
+
+
         `return “No issues, it should be same”`
+
+
     `else`
+
+
         `return “Something Phishy is going on”`
 
+
+
 `else `
+
+
     `return “Both images are different. We are skipping the test”`
 
+
+
 `End`
+
+
 
