@@ -26,13 +26,9 @@ So, we found that `facebook.com` is the domain that attacker is trying to copy. 
 Here is the logic, 
 
 `“comparing images” #Some function here`
-
 `If Norm ==0`
-
     `“perform DOM check here” #Some function here`
-
 `else`
-
     `return “Both images are different. We are skipping the test”`
 
 
